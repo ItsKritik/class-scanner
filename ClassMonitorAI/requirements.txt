@@ -1,0 +1,20 @@
+# Компьютерное зрение
+opencv-python>=4.8.0
+ultralytics>=8.0.0
+mediapipe>=0.10.0
+
+# GUI
+PyQt5>=5.15.0
+
+# База данных и безопасность
+bcrypt>=4.0.0
+
+# Обработка данных
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Звук
+pygame>=2.5.0
+
+# Сборка EXE
+pyinstaller>=6.0.0
